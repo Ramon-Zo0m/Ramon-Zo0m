@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="900" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="65%" stop-color="#131922" />
+      <stop offset="100%" stop-color="#0f1d28" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f0f6fc" />
+      <stop offset="100%" stop-color="#a5f3fc" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="166" rx="14" fill="url(#heroBg)" stroke="#30363d" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="166" rx="14" fill="url(#glowCyan)" />
+
+  <g stroke="#2dd4bf" stroke-opacity="0.24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M680 34 H760 L784 58 H858" />
+    <path d="M715 72 H792 L812 92 H874" />
+    <path d="M665 112 H748 L774 138 H848" />
+    <path d="M792 18 V44 L816 68 V116" stroke="#38bdf8" stroke-opacity="0.2" />
+    <rect x="774" y="54" width="26" height="26" rx="5" fill="#0d1117" fill-opacity="0.7" stroke="#2dd4bf" stroke-opacity="0.4" />
+    <circle cx="787" cy="67" r="4" fill="#2dd4bf" fill-opacity="0.55">
+      <animate attributeName="fill-opacity" values="0.35;0.95;0.35" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="680" cy="34" r="2.8" fill="#38bdf8" fill-opacity="0.55" />
+    <circle cx="858" cy="58" r="2.8" fill="#2dd4bf" fill-opacity="0.7" />
+    <circle cx="874" cy="92" r="2.8" fill="#2dd4bf" fill-opacity="0.5" />
+    <circle cx="665" cy="112" r="2.8" fill="#38bdf8" fill-opacity="0.45" />
+    <circle cx="848" cy="138" r="2.8" fill="#2dd4bf" fill-opacity="0.6" />
+  </g>
+
+  <rect x="28" y="22" width="186" height="24" rx="12" fill="#0d262b" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1" />
+  <text x="121" y="38" text-anchor="middle" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6">CODE · SYSTEMS · HARDWARE</text>
+
+  <rect x="224" y="22" width="102" height="24" rx="12" fill="#1b2230" stroke="#30363d" stroke-width="1" />
+  <circle cx="240" cy="34" r="4" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="282" y="38" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">PT-BR · EN</text>
+
+  <text x="28" y="88" fill="url(#accentText)" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.4">Ramon_Zo0m</text>
+
+  <text x="28" y="116" fill="#c9d1d9" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">Full Stack, Desktop &amp; Low-Level Developer  ·  CS Undergrad @ IFSP</text>
+  <text x="28" y="139" fill="#8b949e" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Aplicações web, ferramentas desktop em tempo real, hardware &amp; engenharia reversa</text>
+</svg>
