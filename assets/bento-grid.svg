@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" fill="none">
+  <rect x="1" y="1" width="440" height="262" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+
+  <text x="26" y="36" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">&lt;/&gt;</text>
+  <text x="58" y="36" fill="#f0f6fc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Focus &amp; Lab</text>
+  <text x="155" y="36" fill="#8b949e" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">· Foco Técnico</text>
+  <line x1="26" y1="52" x2="415" y2="52" stroke="#21262d" stroke-width="1" />
+
+  <circle cx="32" cy="77" r="4" fill="#38bdf8" />
+  <text x="48" y="81" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Web &amp; Back-end</text>
+  <text x="48" y="99" fill="#8b949e" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Node.js, PHP (Laravel), Java (Spring Boot), MySQL</text>
+
+  <circle cx="32" cy="124" r="4" fill="#2dd4bf" />
+  <text x="48" y="128" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Desktop &amp; Real-Time</text>
+  <text x="48" y="146" fill="#8b949e" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Electron, Socket.io, Konva.js, React, HTML5/CSS3</text>
+
+  <circle cx="32" cy="171" r="4" fill="#a78bfa" />
+  <text x="48" y="175" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Systems &amp; Hardware</text>
+  <text x="48" y="193" fill="#8b949e" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">C, C++, Python, GPIO/I2C, Reverse Engineering</text>
+
+  <circle cx="32" cy="218" r="4" fill="#34d399" />
+  <text x="48" y="222" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Open Source &amp; Extension</text>
+  <text x="48" y="240" fill="#8b949e" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">MeuVTT, Projeto Bem-Te-Vi (TV Box), NAPNE</text>
+
+  <rect x="459" y="1" width="440" height="262" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+
+  <text x="484" y="36" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">#</text>
+  <text x="502" y="36" fill="#f0f6fc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Environment &amp; Specs</text>
+  <text x="665" y="36" fill="#8b949e" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">· Ambiente</text>
+  <line x1="484" y1="52" x2="873" y2="52" stroke="#21262d" stroke-width="1" />
+
+  <text x="484" y="80" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">OS &amp; WORKFLOW</text>
+  <text x="484" y="101" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Linux · Windows · Git &amp; GitHub · Vite · Composer</text>
+
+  <text x="484" y="136" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">CERTIFICATIONS</text>
+  <rect x="484" y="146" width="166" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1" />
+  <text x="567" y="163" text-anchor="middle" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">AWS Cloud Foundations</text>
+
+  <rect x="658" y="146" width="106" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1" />
+  <text x="711" y="163" text-anchor="middle" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Cisco CCNA</text>
+
+  <rect x="772" y="146" width="102" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1" />
+  <text x="823" y="163" text-anchor="middle" fill="#e6edf3" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Cisco HW</text>
+
+  <text x="484" y="202" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">LANGUAGES · IDIOMAS</text>
+  <rect x="484" y="212" width="108" height="26" rx="6" fill="#0d262b" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1" />
+  <text x="538" y="229" text-anchor="middle" fill="#5eead4" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">PT · Native</text>
+
+  <rect x="600" y="212" width="150" height="26" rx="6" fill="#1b2230" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+  <text x="675" y="229" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">EN · Conversational</text>
+
+  <rect x="758" y="212" width="116" height="26" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1" />
+  <text x="816" y="229" text-anchor="middle" fill="#c9d1d9" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">IT · Reading</text>
+</svg>
